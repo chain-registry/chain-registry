@@ -8,9 +8,13 @@
   "networkType": "mainnet",
   "bech32Prefix": "lumera",
   "keyAlgos": [
+    "ethsecp256k1",
     "secp256k1"
   ],
-  "slip44": 118,
+  "slip44": 60,
+  "extraCodecs": [
+    "ethermint"
+  ],
   "fees": {
     "feeTokens": [
       {
@@ -32,10 +36,10 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.50.12"
+      "version": "v0.53.8"
     },
     "cosmwasm": {
-      "version": "v0.53.0",
+      "version": "v0.61.15",
       "enabled": true
     }
   },
@@ -92,6 +96,11 @@
       },
       {
         "address": "lumera-grpc.polkachu.com:30790"
+      }
+    ],
+    "evmHttpJsonrpc": [
+      {
+        "address": "https://evm-rpc.lumera.io:443"
       }
     ]
   },
