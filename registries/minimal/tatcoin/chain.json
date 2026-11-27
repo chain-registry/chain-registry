@@ -1,0 +1,46 @@
+{
+  "$schema": "../chain.schema.json",
+  "chainName": "tatcoin",
+  "chainType": "cosmos",
+  "chainId": "tat-1",
+  "prettyName": "TatCoin",
+  "networkType": "mainnet",
+  "website": "https://tat-coin.duckdns.org",
+  "bech32Prefix": "tat",
+  "keyAlgos": [
+    "secp256k1"
+  ],
+  "slip44": 118,
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "utat",
+        "lowGasPrice": 0.025,
+        "averageGasPrice": 0.03,
+        "highGasPrice": 0.04
+      }
+    ]
+  },
+  "staking": {
+    "stakingTokens": [
+      {
+        "denom": "utat"
+      }
+    ]
+  },
+  "codebase": {
+
+  },
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://tat-coin.duckdns.org/rpc/"
+      }
+    ],
+    "rest": [
+      {
+        "address": "https://tat-coin.duckdns.org"
+      }
+    ]
+  }
+}

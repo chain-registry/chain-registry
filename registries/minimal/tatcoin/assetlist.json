@@ -1,0 +1,27 @@
+{
+  "$schema": "../assetlist.schema.json",
+  "chainName": "tatcoin",
+  "assets": [
+    {
+      "description": "The native staking and transaction fee token of the TatCoin blockchain.",
+      "denomUnits": [
+        {
+          "denom": "utat",
+          "exponent": 0,
+          "aliases": [
+            "microtat"
+          ]
+        },
+        {
+          "denom": "TAT",
+          "exponent": 6
+        }
+      ],
+      "assetType": "sdk.coin",
+      "base": "utat",
+      "display": "TAT",
+      "name": "TatCoin",
+      "symbol": "TAT"
+    }
+  ]
+}

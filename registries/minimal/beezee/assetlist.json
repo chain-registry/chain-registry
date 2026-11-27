@@ -637,6 +637,24 @@
         }
       ],
       "coingeckoId": "dragon-coin-2"
+    },
+    {
+      "description": "FARM Coin - premium currency of the FarmGameBE game",
+      "denomUnits": [
+        {
+          "denom": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+          "exponent": 0
+        },
+        {
+          "denom": "fmc",
+          "exponent": 6
+        }
+      ],
+      "assetType": "sdk.coin",
+      "base": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+      "name": "FARM Coin",
+      "display": "fmc",
+      "symbol": "FMC"
     }
   ]
 }

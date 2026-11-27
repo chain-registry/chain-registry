@@ -1,0 +1,67 @@
+{
+  "$schema": "../chain.schema.json",
+  "chainName": "kripton",
+  "networkType": "mainnet",
+  "website": "https://kripton.live",
+  "prettyName": "KRIPTON",
+  "chainType": "cosmos",
+  "chainId": "kripton-1",
+  "bech32Prefix": "kripton",
+  "keyAlgos": [
+    "secp256k1"
+  ],
+  "slip44": 118,
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "ukpt",
+        "fixedMinGasPrice": 1,
+        "lowGasPrice": 1,
+        "averageGasPrice": 1.5,
+        "highGasPrice": 2
+      }
+    ]
+  },
+  "staking": {
+    "stakingTokens": [
+      {
+        "denom": "ukpt"
+      }
+    ]
+  },
+  "codebase": {
+    "sdk": {
+      "type": "cosmos",
+      "version": "v0.53.8"
+    }
+  },
+  "images": [
+    {
+      "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png",
+      "theme": {
+        "circle": true,
+        "darkMode": false
+      }
+    }
+  ],
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://rpc.kripton.live"
+      }
+    ],
+    "rest": [
+      {
+        "address": "https://api.kripton.live"
+      }
+    ]
+  },
+  "explorers": [
+    {
+      "kind": "kripton-explorer",
+      "url": "https://kripton.live/explorer/",
+      "txPage": "https://kripton.live/explorer/#/tx/${txHash}",
+      "accountPage": "https://kripton.live/explorer/#/account/${accountAddress}"
+    }
+  ]
+}
