@@ -18,8 +18,7 @@
       "base": "upaxi",
       "name": "Paxi Network",
       "display": "paxi",
-      "symbol": "PAXI",
-      "coingeckoId": "paxi-network"
+      "symbol": "PAXI"
     },
     {
       "description": "Circle's stablecoin on Paxi Network",

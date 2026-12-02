@@ -31,13 +31,13 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.53.8",
-      "tag": "v0.53.8"
+      "version": "v0.53.9",
+      "tag": "v0.53.9"
     },
     "cosmwasm": {
-      "version": "v0.60.10",
+      "version": "v0.60.11",
       "repo": "https://github.com/CosmWasm/wasmd",
-      "tag": "v0.60.10"
+      "tag": "v0.60.11"
     }
   },
   "apis": {

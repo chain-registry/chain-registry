@@ -54,6 +54,11 @@
       {
         "address": "https://api.kripton.live"
       }
+    ],
+    "grpc": [
+      {
+        "address": "api.kripton.live:443"
+      }
     ]
   },
   "explorers": [

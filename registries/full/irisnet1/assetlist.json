@@ -1,0 +1,49 @@
+{
+  "$schema": "../assetlist.schema.json",
+  "chainName": "irisnet1",
+  "assets": [
+    {
+      "description": "The IRIS token was the native governance token of the halted irishub-1 IRISnet chain.",
+      "denomUnits": [
+        {
+          "denom": "uiris",
+          "exponent": 0
+        },
+        {
+          "denom": "iris",
+          "exponent": 6
+        }
+      ],
+      "base": "uiris",
+      "name": "IRISnet",
+      "display": "iris",
+      "symbol": "IRIS",
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+      },
+      "coingeckoId": "iris-network",
+      "traces": [
+        {
+          "type": "legacy-mintage",
+          "counterparty": {
+            "chainName": "irisnet",
+            "baseDenom": "uiris"
+          },
+          "provider": "IRISnet"
+        }
+      ],
+      "images": [
+        {
+          "imageSync": {
+            "chainName": "irisnet",
+            "baseDenom": "uiris"
+          },
+          "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+          "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+        }
+      ],
+      "assetType": "sdk.coin"
+    }
+  ]
+}

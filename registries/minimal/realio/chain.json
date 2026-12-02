@@ -35,7 +35,7 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.50"
+      "version": "v0.53"
     }
   },
   "apis": {
@@ -195,6 +195,15 @@
       "url": "https://explorer.moonbridge.org/realio",
       "txPage": "https://explorer.moonbridge.org/realio/tx/${txHash}",
       "accountPage": "https://explorer.moonbridge.org/realio/account/${accountAddress}"
+    },
+    {
+      "kind": "Kynraze Explorer",
+      "url": "https://explorer.kynraze.com/realio",
+      "txPage": "https://explorer.kynraze.com/realio/tx/${txHash}",
+      "accountPage": "https://explorer.kynraze.com/realio/account/${accountAddress}",
+      "validatorPage": "https://explorer.kynraze.com/realio/validators/${validatorAddress}",
+      "proposalPage": "https://explorer.kynraze.com/realio/gov/${proposalId}",
+      "blockPage": "https://explorer.kynraze.com/realio/blocks/${blockHeight}"
     }
   ],
   "images": [

@@ -307,8 +307,7 @@
           },
           "provider": "Edgevana"
         }
-      ],
-      "coingeckoId": "edgevana-staked-sol"
+      ]
     },
     {
       "description": "A liquid staked token that represents SOL staked to Helius's validator.",
@@ -543,8 +542,7 @@
       "base": "7TSCoke2mSZzAtyuRmzANf9virrnyv4xSUeaxUrKkLqw",
       "name": "monKEYS",
       "display": "monKEYS",
-      "symbol": "MONKEYS",
-      "coingeckoId": "monkeys-2"
+      "symbol": "MONKEYS"
     },
     {
       "description": "Official Trump token on Solana blockchain.",

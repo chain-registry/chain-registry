@@ -85,7 +85,7 @@
         {
           "type": "liquid-stake",
           "counterparty": {
-            "chainName": "irisnet",
+            "chainName": "irisnet1",
             "baseDenom": "uiris"
           },
           "provider": "StaFiHub"

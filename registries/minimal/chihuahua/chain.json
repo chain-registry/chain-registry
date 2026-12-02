@@ -46,9 +46,6 @@
         "address": "https://rpc.chihuahua.wtf"
       },
       {
-        "address": "https://chihuahua-rpc.kleomedes.network"
-      },
-      {
         "address": "https://chihuahua-mainnet-rpc.autostake.com:443"
       },
       {
@@ -73,9 +70,6 @@
       },
       {
         "address": "https://chihuahua-api.polkachu.com"
-      },
-      {
-        "address": "https://chihuahua-api.kleomedes.network"
       },
       {
         "address": "https://chihuahua-mainnet-lcd.autostake.com:443"
