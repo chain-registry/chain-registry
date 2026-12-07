@@ -143,6 +143,9 @@
       },
       {
         "address": "https://atomone-mainnet-rpc.crouton.digital"
+      },
+      {
+        "address": "https://atomone-mainnet-rpc.hazennetworksolutions.com"
       }
     ],
     "rest": [
@@ -244,6 +247,9 @@
       },
       {
         "address": "https://atomone-mainnet-api.crouton.digital"
+      },
+      {
+        "address": "https://atomone-mainnet-api.hazennetworksolutions.com"
       }
     ],
     "grpc": [
@@ -315,6 +321,14 @@
       },
       {
         "address": "grpc.atomone.indonode.net:443"
+      },
+      {
+        "address": "atomone-mainnet-grpc.hazennetworksolutions.com:443"
+      }
+    ],
+    "wss": [
+      {
+        "address": "wss://atomone-mainnet-rpc.hazennetworksolutions.com/websocket"
       }
     ]
   },
@@ -453,6 +467,15 @@
       "url": "https://explorer.crouton.digital/mainnets/atomone/overview",
       "txPage": "https://explorer.crouton.digital/mainnets/atomone/transactions/${txHash}",
       "accountPage": "https://explorer.crouton.digital/mainnets/atomone/account/${accountAddress}"
+    },
+    {
+      "kind": "Hazen Explorer",
+      "url": "https://explorer.hazennetworksolutions.com/atomone-mainnet/",
+      "txPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/tx/?hash=${txHash}",
+      "accountPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/account/?address=${accountAddress}",
+      "validatorPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/validator/?address=${validatorAddress}",
+      "proposalPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/proposal/?id=${proposalId}",
+      "blockPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/block/?height=${blockHeight}"
     }
   ],
   "images": [

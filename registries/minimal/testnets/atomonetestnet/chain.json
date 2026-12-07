@@ -52,6 +52,9 @@
       },
       {
         "address": "https://atomone-testnet-rpc.cogwheel.zone"
+      },
+      {
+        "address": "https://atomone-testnet-rpc.hazennetworksolutions.com"
       }
     ],
     "rest": [
@@ -63,6 +66,9 @@
       },
       {
         "address": "https://atomone-testnet-api.cogwheel.zone"
+      },
+      {
+        "address": "https://atomone-testnet-api.hazennetworksolutions.com"
       }
     ],
     "grpc": [
@@ -74,6 +80,9 @@
       },
       {
         "address": "atomone-testnet-grpc.cogwheel.zone:443"
+      },
+      {
+        "address": "atomone-testnet-grpc.hazennetworksolutions.com:443"
       }
     ]
   },
@@ -116,6 +125,15 @@
       "validatorPage": "https://explorer.kynraze.com/atomone-testnet/validators/${validatorAddress}",
       "proposalPage": "https://explorer.kynraze.com/atomone-testnet/gov/${proposalId}",
       "blockPage": "https://explorer.kynraze.com/atomone-testnet/blocks/${blockHeight}"
+    },
+    {
+      "kind": "Hazen Explorer",
+      "url": "https://explorer.hazennetworksolutions.com/atomone-testnet/",
+      "txPage": "https://explorer.hazennetworksolutions.com/atomone-testnet/tx/?hash=${txHash}",
+      "accountPage": "https://explorer.hazennetworksolutions.com/atomone-testnet/account/?address=${accountAddress}",
+      "validatorPage": "https://explorer.hazennetworksolutions.com/atomone-testnet/validator/?address=${validatorAddress}",
+      "proposalPage": "https://explorer.hazennetworksolutions.com/atomone-testnet/proposal/?id=${proposalId}",
+      "blockPage": "https://explorer.hazennetworksolutions.com/atomone-testnet/block/?height=${blockHeight}"
     }
   ],
   "images": [

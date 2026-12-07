@@ -91,9 +91,6 @@
     ],
     "grpc": [
       {
-        "address": "provenance-grpc.panthea.eu:16780"
-      },
-      {
         "address": "provenance-grpc.polkachu.com:27090"
       },
       {
