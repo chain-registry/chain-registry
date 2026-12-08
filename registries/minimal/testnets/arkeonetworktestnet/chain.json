@@ -33,9 +33,6 @@
         "address": "https://arkeonetwork-testnet.nodejumper.io:26657"
       },
       {
-        "address": "https://test-arkeo-rpc.kynraze.com"
-      },
-      {
         "address": "https://testnet-arkeo-rpc.lavenderfive.com"
       },
       {
@@ -48,9 +45,6 @@
     "rest": [
       {
         "address": "https://arkeonetwork-testnet.nodejumper.io:1317"
-      },
-      {
-        "address": "https://test-arkeo-api.kynraze.com"
       },
       {
         "address": "https://testnet-arkeo-api.lavenderfive.com"

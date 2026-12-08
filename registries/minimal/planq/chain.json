@@ -50,9 +50,6 @@
         "address": "https://rpc.planq.nodestake.org"
       },
       {
-        "address": "https://planq-rpc.kynraze.com"
-      },
-      {
         "address": "https://rpc.planq.indonode.net"
       },
       {
@@ -83,9 +80,6 @@
       },
       {
         "address": "https://api.planq.nodestake.org"
-      },
-      {
-        "address": "https://planq-api.kynraze.com"
       },
       {
         "address": "https://api.planq.indonode.net"
@@ -207,11 +201,6 @@
       "kind": "Roomit",
       "url": "https://explorer.tendermint.roomit.xyz/planq-mainnet",
       "txPage": "https://explorer.tendermint.roomit.xyz/planq-mainnet/transaction/${txHash}"
-    },
-    {
-      "kind": "Kynraze",
-      "url": "https://explorer.kynraze.com/planq",
-      "txPage": "https://explorer.kynraze.com/planq/tx/${txHash}"
     },
     {
       "kind": "THE EXPLORER",

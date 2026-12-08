@@ -35,9 +35,6 @@
     "rpc": [
       {
         "address": "https://rpc-lumenx.cryptonet.pl/"
-      },
-      {
-        "address": "https://lumenx-rpc.kynraze.com/"
       }
     ],
     "rest": [
@@ -52,9 +49,6 @@
       }
     ],
     "grpc": [
-      {
-        "address": "https://lumenx-grpc.kynraze.com"
-      },
       {
         "address": "https://grpc-lumenx.nodine.id"
       },
@@ -73,11 +67,6 @@
       "kind": "ping.pub",
       "url": "https://explorer.cryptonet.pl/lumenx",
       "txPage": "https://explorer.cryptonet.pl/lumenx/tx/${txHash}"
-    },
-    {
-      "kind": "Kynraze",
-      "url": "https://explorer.kynraze.com/lumenx",
-      "txPage": "https://explorer.kynraze.com/lumenx/tx/${txHash}"
     },
     {
       "kind": "ComunityNode",
