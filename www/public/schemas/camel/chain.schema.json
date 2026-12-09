@@ -389,7 +389,8 @@
           "ethsecp256k1",
           "ed25519",
           "sr25519",
-          "bn254"
+          "bn254",
+          "mldsa44"
         ],
         "uniqueItems": true
       }
