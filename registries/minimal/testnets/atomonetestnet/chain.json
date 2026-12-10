@@ -55,6 +55,9 @@
       },
       {
         "address": "https://atomone-testnet-rpc.hazennetworksolutions.com"
+      },
+      {
+        "address": "https://atomone-testnet-rpc.kynraze.com"
       }
     ],
     "rest": [
@@ -69,6 +72,9 @@
       },
       {
         "address": "https://atomone-testnet-api.hazennetworksolutions.com"
+      },
+      {
+        "address": "https://atomone-testnet-api.kynraze.com"
       }
     ],
     "grpc": [
@@ -83,6 +89,9 @@
       },
       {
         "address": "atomone-testnet-grpc.hazennetworksolutions.com:443"
+      },
+      {
+        "address": "https://atomone-testnet-grpc.kynraze.com"
       }
     ]
   },

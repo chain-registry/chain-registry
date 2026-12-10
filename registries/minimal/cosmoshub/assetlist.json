@@ -1383,7 +1383,8 @@
           },
           "provider": "Hydro"
         }
-      ]
+      ],
+      "coingeckoId": "hydro-staked-atom"
     },
     {
       "description": "liATOM is a liquid staking token for ATOM on Cosmos Hub, issued by the liatom-hub CosmWasm contract through TokenFactory. Its value rises against ATOM as staking rewards accrue.",
@@ -1410,6 +1411,34 @@
             "baseDenom": "uatom"
           },
           "provider": "Red Lion"
+        }
+      ]
+    },
+    {
+      "description": "ATOM staked on the Cosmos Hub, liquid and redeemable.",
+      "denomUnits": [
+        {
+          "denom": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+          "exponent": 0
+        },
+        {
+          "denom": "vATOM",
+          "exponent": 6
+        }
+      ],
+      "assetType": "sdk.coin",
+      "base": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+      "name": "Liquid Staked ATOM",
+      "display": "vATOM",
+      "symbol": "vATOM",
+      "traces": [
+        {
+          "type": "liquid-stake",
+          "counterparty": {
+            "chainName": "cosmoshub",
+            "baseDenom": "uatom"
+          },
+          "provider": "ATOM Renaissance"
         }
       ]
     }

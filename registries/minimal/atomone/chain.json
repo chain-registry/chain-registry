@@ -112,9 +112,6 @@
         "address": "https://m-atomone-rpc.ruangnode.com:443"
       },
       {
-        "address": "https://atomone-rpc.kynraze.com:443"
-      },
-      {
         "address": "https://atomone-rpc.stakerhouse.com"
       },
       {
@@ -146,6 +143,9 @@
       },
       {
         "address": "https://atomone-mainnet-rpc.hazennetworksolutions.com"
+      },
+      {
+        "address": "https://atomone-rpc.kynraze.com"
       }
     ],
     "rest": [
@@ -216,9 +216,6 @@
         "address": "https://m-atomone-api.ruangnode.com:443"
       },
       {
-        "address": "https://atomone-api.kynraze.com:443"
-      },
-      {
         "address": "https://atomone-rest.stakerhouse.com"
       },
       {
@@ -250,6 +247,9 @@
       },
       {
         "address": "https://atomone-mainnet-api.hazennetworksolutions.com"
+      },
+      {
+        "address": "https://atomone-api.kynraze.com"
       }
     ],
     "grpc": [
@@ -299,9 +299,6 @@
         "address": "m-atomone-grpc.ruangnode.com:12090"
       },
       {
-        "address": "atomone-grpc.kynraze.com:77"
-      },
-      {
         "address": "mainnet-atomone.konsortech.xyz:12090"
       },
       {
@@ -324,6 +321,9 @@
       },
       {
         "address": "atomone-mainnet-grpc.hazennetworksolutions.com:443"
+      },
+      {
+        "address": "atomone-grpc.kynraze.com:443"
       }
     ],
     "wss": [

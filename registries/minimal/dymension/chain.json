@@ -57,9 +57,6 @@
         "address": "https://rpc.lavenderfive.com:443/dymension"
       },
       {
-        "address": "https://dymension-rpc.kynraze.com"
-      },
-      {
         "address": "https://m-dymension.rpc.utsa.tech"
       },
       {
@@ -149,9 +146,6 @@
         "address": "https://rest.lavenderfive.com:443/dymension"
       },
       {
-        "address": "https://dymension-api.kynraze.com"
-      },
-      {
         "address": "https://m-dymension.api.utsa.tech"
       },
       {
@@ -236,9 +230,6 @@
       },
       {
         "address": "dymension.lavenderfive.com:443"
-      },
-      {
-        "address": "dymension-grpc.kynraze.com:77"
       },
       {
         "address": "https://grpc-dymension.nodeist.net"

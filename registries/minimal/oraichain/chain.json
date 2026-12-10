@@ -82,6 +82,9 @@
       },
       {
         "address": "https://orai-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://oraichain-rpc.kynraze.com"
       }
     ],
     "rest": [
@@ -114,6 +117,9 @@
       },
       {
         "address": "https://orai-api.polkachu.com"
+      },
+      {
+        "address": "https://oraichain-api.kynraze.com"
       }
     ],
     "grpc": [
@@ -146,6 +152,9 @@
       },
       {
         "address": "orai-grpc.polkachu.com:23390"
+      },
+      {
+        "address": "oraichain-grpc.kynraze.com:443"
       }
     ]
   },

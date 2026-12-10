@@ -72,6 +72,9 @@
       },
       {
         "address": "https://realio-rpc.moonbridge.org"
+      },
+      {
+        "address": "https://realio-rpc.kynraze.com"
       }
     ],
     "rest": [
@@ -107,6 +110,9 @@
       },
       {
         "address": "https://realio-api.moonbridge.org"
+      },
+      {
+        "address": "https://realio-api.kynraze.com"
       }
     ],
     "grpc": [
@@ -133,6 +139,9 @@
       },
       {
         "address": "realio-grpc.noders.services:22090"
+      },
+      {
+        "address": "realio-grpc.kynraze.com:443"
       }
     ],
     "evmHttpJsonrpc": [
@@ -150,6 +159,9 @@
       },
       {
         "address": "https://realio_rio_mainnet_evm.chain.whenmoonwhenlambo.money"
+      },
+      {
+        "address": "https://realio-json-rpc.kynraze.com"
       }
     ]
   },
