@@ -1,0 +1,61 @@
+{
+  "$schema": "../chain.schema.json",
+  "chainName": "aether",
+  "chainType": "cosmos",
+  "chainId": "aether-1",
+  "prettyName": "Aether",
+  "website": "https://explorer.aethchain.org",
+  "description": "Aether is a proof-of-work Cosmos SDK chain: validator seats are earned by native scrypt mining, not stake, and every account signs with ML-DSA-44 (NIST FIPS 204), a post-quantum signature scheme. Wallets that sign only secp256k1 (or ethsecp256k1) cannot sign for Aether accounts; they can still send to aether1 addresses over IBC.",
+  "networkType": "mainnet",
+  "bech32Prefix": "aether",
+  "slip44": 118,
+  "keyAlgos": [
+    "mldsa44"
+  ],
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "uaeth",
+        "fixedMinGasPrice": 0.0001,
+        "lowGasPrice": 0.0001,
+        "averageGasPrice": 0.0002,
+        "highGasPrice": 0.0005
+      }
+    ]
+  },
+  "codebase": {
+    "sdk": {
+      "type": "cosmos",
+      "version": "0.50.14"
+    }
+  },
+  "images": [
+    {
+      "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
+      "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg",
+      "theme": {
+        "darkMode": true
+      }
+    }
+  ],
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://rpc.aethchain.org"
+      }
+    ],
+    "grpc": [
+      {
+        "address": "grpc.aethchain.org:443"
+      }
+    ]
+  },
+  "explorers": [
+    {
+      "kind": "aether-explorer",
+      "url": "https://explorer.aethchain.org",
+      "txPage": "https://explorer.aethchain.org/tx/${txHash}",
+      "accountPage": "https://explorer.aethchain.org/address/${accountAddress}"
+    }
+  ]
+}

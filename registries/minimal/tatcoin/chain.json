@@ -6,6 +6,13 @@
   "prettyName": "TatCoin",
   "networkType": "mainnet",
   "website": "https://tat-coin.duckdns.org",
+  "explorers": [
+    {
+      "kind": "TatCoin Explorer",
+      "url": "https://tat-coin.duckdns.org/explorer",
+      "txPage": "https://tat-coin.duckdns.org/explorer?tx={txHash}"
+    }
+  ],
   "bech32Prefix": "tat",
   "keyAlgos": [
     "secp256k1"
