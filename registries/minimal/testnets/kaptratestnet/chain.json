@@ -1,0 +1,73 @@
+{
+  "$schema": "../../chain.schema.json",
+  "chainName": "kaptratestnet",
+  "website": "https://kaptra.xyz/",
+  "networkType": "testnet",
+  "prettyName": "Kaptra Testnet",
+  "chainType": "cosmos",
+  "chainId": "kaptra-testnet-1",
+  "bech32Prefix": "kptr",
+  "keyAlgos": [
+    "secp256k1"
+  ],
+  "slip44": 118,
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "ukptr",
+        "fixedMinGasPrice": 0.0025,
+        "lowGasPrice": 0.0025,
+        "averageGasPrice": 0.005,
+        "highGasPrice": 0.01
+      }
+    ]
+  },
+  "staking": {
+    "stakingTokens": [
+      {
+        "denom": "ukptr"
+      }
+    ]
+  },
+  "codebase": {
+    "sdk": {
+      "type": "cosmos",
+      "version": "0.53.9"
+    }
+  },
+  "description": "Kaptra is a Cosmos SDK chain for AI-agent payments and in-game currencies, with a fixed supply of 1,000,000,000 KPTR and permissioned validators.",
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://rpc.kaptra.xyz"
+      }
+    ],
+    "rest": [
+      {
+        "address": "https://api.kaptra.xyz"
+      }
+    ],
+    "wss": [
+      {
+        "address": "wss://rpc.kaptra.xyz/websocket"
+      }
+    ]
+  },
+  "explorers": [
+    {
+      "kind": "Kaptra Explorer",
+      "url": "https://block.kaptra.xyz",
+      "txPage": "https://block.kaptra.xyz/tx/${txHash}",
+      "accountPage": "https://block.kaptra.xyz/account/${accountAddress}"
+    }
+  ],
+  "images": [
+    {
+      "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/testnets/kaptratestnet/images/kaptra.png",
+      "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/testnets/kaptratestnet/images/kaptra.svg",
+      "theme": {
+        "circle": false
+      }
+    }
+  ]
+}

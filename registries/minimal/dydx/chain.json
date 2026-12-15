@@ -41,7 +41,7 @@
       "type": "cosmos",
       "repo": "https://github.com/dydxprotocol/cosmos-sdk",
       "version": "v0.50.11",
-      "tag": "v0.50.6-0.20261028165009-dbf5fc6a5b03"
+      "tag": "v0.50.6-0.20261207154647-0977fc4ea08c"
     }
   },
   "description": "Our goal is to build open source code that can power a first class product and trading experience.",

@@ -5,7 +5,7 @@
   "website": "https://axiome.pro/",
   "prettyName": "Axiome",
   "chainType": "cosmos",
-  "chainId": "axiome-1",
+  "chainId": "axiome-3",
   "bech32Prefix": "axm",
   "keyAlgos": [
     "secp256k1"
@@ -15,8 +15,8 @@
     "feeTokens": [
       {
         "denom": "uaxm",
-        "fixedMinGasPrice": 1,
-        "lowGasPrice": 1,
+        "fixedMinGasPrice": 1.5,
+        "lowGasPrice": 1.5,
         "averageGasPrice": 1.65,
         "highGasPrice": 7.4
       }
@@ -25,10 +25,10 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.50.3"
+      "version": "v0.53.9"
     },
     "cosmwasm": {
-      "version": "v0.50.0",
+      "version": "v0.60.11",
       "enabled": true
     }
   },
