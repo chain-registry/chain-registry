@@ -8,14 +8,14 @@
   "chainId": "uptick_117-1",
   "bech32Prefix": "uptick",
   "keyAlgos": [
-    "secp256k1"
+    "ethsecp256k1"
   ],
   "slip44": 60,
   "fees": {
     "feeTokens": [
       {
         "denom": "auptick",
-        "fixedMinGasPrice": 13000000000,
+        "fixedMinGasPrice": 10000000000,
         "lowGasPrice": 13000000000,
         "averageGasPrice": 16000000000,
         "highGasPrice": 20000000000
@@ -32,20 +32,20 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.50.11"
+      "version": "v0.53.8"
     },
     "cosmwasm": {
-      "version": "v0.53.3",
+      "version": "v0.61.14",
       "enabled": true
     }
   },
   "apis": {
     "rpc": [
       {
-        "address": "https://rpc.uptick.nodestake.org"
+        "address": "https://rpc.uptick.network"
       },
       {
-        "address": "http://uptick.rpc.m.stavr.tech:3157"
+        "address": "https://rpc.uptick.nodestake.org"
       },
       {
         "address": "https://m-uptick.rpc.utsa.tech"
@@ -60,9 +60,6 @@
         "address": "https://uptick-rpc.stakerhouse.com"
       },
       {
-        "address": "https://rpc-uptick.sr20de.xyz"
-      },
-      {
         "address": "https://uptick-rpc.noders.services"
       },
       {
@@ -70,6 +67,9 @@
       }
     ],
     "rest": [
+      {
+        "address": "https://rest.uptick.network"
+      },
       {
         "address": "https://api.uptick.nodestake.org"
       },
@@ -89,9 +89,6 @@
         "address": "https://uptick-rest.stakerhouse.com"
       },
       {
-        "address": "https://api-uptick.sr20de.xyz"
-      },
-      {
         "address": "https://uptick-api.noders.services"
       },
       {
@@ -100,13 +97,10 @@
     ],
     "grpc": [
       {
+        "address": "grpc.uptick.network:443"
+      },
+      {
         "address": "https://grpc.uptick.nodestake.org"
-      },
-      {
-        "address": "uptick.grpc.nodersteam.com:9211"
-      },
-      {
-        "address": "uptick.grpc.m.stavr.tech:1901"
       },
       {
         "address": "uptick-mainnet-grpc.itrocket.net:443"
@@ -118,10 +112,7 @@
         "address": "uptick-grpc.stakerhouse.com:443"
       },
       {
-        "address": "https://grpc-uptick.sr20de.xyz"
-      },
-      {
-        "address": "uptick-grpc.noders.services:24090"
+        "address": "uptick-grpc.noders.services:443"
       },
       {
         "address": "grpc.uptick.citizenweb3.com:443"
@@ -129,16 +120,13 @@
     ],
     "evmHttpJsonrpc": [
       {
+        "address": "https://json-rpc.uptick.network"
+      },
+      {
         "address": "https://jsonrpc.uptick.nodestake.org"
       },
       {
         "address": "https://uptick.jsonrpc.liveraven.net"
-      },
-      {
-        "address": "https://evm-uptick.sr20de.xyz"
-      },
-      {
-        "address": "https://uptick-jsonrpc.noders.services"
       }
     ]
   },

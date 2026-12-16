@@ -1,0 +1,61 @@
+{
+  "$schema": "../../chain.schema.json",
+  "chainName": "origintestnet",
+  "networkType": "testnet",
+  "website": "https://uptick.network/",
+  "prettyName": "Origin Testnet",
+  "chainType": "cosmos",
+  "chainId": "origin_1170-3",
+  "bech32Prefix": "uptick",
+  "keyAlgos": [
+    "ethsecp256k1"
+  ],
+  "slip44": 60,
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "auoc",
+        "fixedMinGasPrice": 10000000000,
+        "lowGasPrice": 13000000000,
+        "averageGasPrice": 16000000000,
+        "highGasPrice": 20000000000
+      }
+    ]
+  },
+  "staking": {
+    "stakingTokens": [
+      {
+        "denom": "auoc"
+      }
+    ]
+  },
+  "codebase": {
+    "sdk": {
+      "type": "cosmos",
+      "version": "v0.53.8"
+    }
+  },
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://rpc.origin.uptick.network"
+      }
+    ],
+    "rest": [
+      {
+        "address": "https://rest.origin.uptick.network"
+      }
+    ],
+    "evmHttpJsonrpc": [
+      {
+        "address": "https://json-rpc.origin.uptick.network"
+      }
+    ]
+  },
+  "images": [
+    {
+      "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/uptick/images/uptick.png",
+      "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/uptick/images/uptick.svg"
+    }
+  ]
+}

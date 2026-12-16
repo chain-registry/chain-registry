@@ -1,0 +1,24 @@
+{
+  "$schema": "../../assetlist.schema.json",
+  "chainName": "origintestnet",
+  "assets": [
+    {
+      "description": "The native test token of Origin Testnet (Uptick Network)",
+      "denomUnits": [
+        {
+          "denom": "auoc",
+          "exponent": 0
+        },
+        {
+          "denom": "uoc",
+          "exponent": 18
+        }
+      ],
+      "base": "auoc",
+      "name": "UOC",
+      "display": "uoc",
+      "symbol": "UOC",
+      "assetType": "sdk.coin"
+    }
+  ]
+}

@@ -86,10 +86,10 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "0.53.8"
+      "version": "0.53.9"
     },
     "cosmwasm": {
-      "version": "0.60.9",
+      "version": "0.60.11",
       "enabled": true
     }
   },
