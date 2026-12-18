@@ -44,6 +44,11 @@
         "address": "https://rpc.aethchain.org"
       }
     ],
+    "rest": [
+      {
+        "address": "https://rest.aethchain.org"
+      }
+    ],
     "grpc": [
       {
         "address": "grpc.aethchain.org:443"

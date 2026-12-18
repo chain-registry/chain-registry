@@ -146,6 +146,9 @@
       },
       {
         "address": "https://atomone-rpc.kynraze.com"
+      },
+      {
+        "address": "https://atomone.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -250,6 +253,9 @@
       },
       {
         "address": "https://atomone-api.kynraze.com"
+      },
+      {
+        "address": "https://atomone.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -324,6 +330,9 @@
       },
       {
         "address": "atomone-grpc.kynraze.com:443"
+      },
+      {
+        "address": "atomone.grpc.m.anode.team:443"
       }
     ],
     "wss": [
@@ -476,6 +485,12 @@
       "validatorPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/validator/?address=${validatorAddress}",
       "proposalPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/proposal/?id=${proposalId}",
       "blockPage": "https://explorer.hazennetworksolutions.com/atomone-mainnet/block/?height=${blockHeight}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/atomone/",
+      "txPage": "https://explorer.anode.team/main/atomone/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/atomone/account/${accountAddress}/"
     }
   ],
   "images": [
