@@ -283,9 +283,9 @@
   },
   "codebase": {
     "cosmwasm": {
-      "version": "0.53.3",
+      "version": "0.54.12",
       "repo": "https://github.com/CosmWasm/wasmd",
-      "tag": "v0.53.3",
+      "tag": "v0.54.12",
       "enabled": true
     },
     "sdk": {
