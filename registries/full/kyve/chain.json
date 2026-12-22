@@ -293,12 +293,6 @@
       "accountPage": "https://ezstaking.app/kyve/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/kyve",
-      "txPage": "https://www.mintscan.io/kyve/txs/${txHash}",
-      "accountPage": "https://www.mintscan.io/kyve/account/${accountAddress}"
-    },
-    {
       "kind": "staking-explorer.com",
       "url": "https://staking-explorer.com/explorer/kyve",
       "txPage": "https://staking-explorer.com/transaction.php?chain=kyve&tx=${txHash}",

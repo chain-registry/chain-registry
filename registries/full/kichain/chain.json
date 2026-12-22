@@ -194,12 +194,6 @@
       "accountPage": "https://ezstaking.app/kichain/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/ki-chain",
-      "txPage": "https://www.mintscan.io/ki-chain/txs/${txHash}",
-      "accountPage": "https://www.mintscan.io/ki-chain/account/${accountAddress}"
-    },
-    {
       "kind": "🔥STAVR🔥",
       "url": "https://explorer.stavr.tech/Kichain-Mainnet",
       "txPage": "https://explorer.stavr.tech/Kichain-Mainnet/tx/${txHash}"

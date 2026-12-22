@@ -136,12 +136,6 @@
       "txPage": "https://ping.pub/bitsong/tx/${txHash}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/bitsong",
-      "txPage": "https://www.mintscan.io/bitsong/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/bitsong/accounts/${accountAddress}"
-    },
-    {
       "kind": "staking-explorer.com",
       "url": "https://staking-explorer.com/explorer/bitsong",
       "txPage": "https://staking-explorer.com/transaction.php?chain=bitsong&tx=${txHash}",

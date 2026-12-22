@@ -211,12 +211,6 @@
       "accountPage": "https://ezstaking.app/lumnetwork/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/lum",
-      "txPage": "https://www.mintscan.io/lum/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/lum/accounts/${accountAddress}"
-    },
-    {
       "kind": "staking-explorer.com",
       "url": "https://staking-explorer.com/explorer/lumnetwork",
       "txPage": "https://staking-explorer.com/transaction.php?chain=lumnetwork&tx=${txHash}",

@@ -130,12 +130,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/bitbadges",
-      "txPage": "https://www.mintscan.io/bitbadges/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/bitbadges/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://explorer.bitbadges.io/BitBadges%20Mainnet",
       "txPage": "https://explorer.bitbadges.io/BitBadges%20Mainnet/txs/${txHash}",

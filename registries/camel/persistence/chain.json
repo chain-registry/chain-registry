@@ -380,7 +380,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/persistence",
       "txPage": "https://www.mintscan.io/persistence/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/persistence/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/persistence/address/${accountAddress}"
     },
     {
       "kind": "ezstaking",

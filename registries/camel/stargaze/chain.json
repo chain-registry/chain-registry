@@ -333,12 +333,6 @@
       "accountPage": "https://ezstaking.app/stargaze/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/stargaze/",
-      "txPage": "https://www.mintscan.io/stargaze/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/stargaze/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/stargaze",
       "txPage": "https://ping.pub/stargaze/tx/${txHash}"

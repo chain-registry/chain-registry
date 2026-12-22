@@ -152,11 +152,6 @@
   },
   "explorers": [
     {
-      "kind": "Mintscan",
-      "url": "https://mintscan.io/celestia-testnet",
-      "txPage": "https://mintscan.io/celestia-testnet/txs/${txHash}"
-    },
-    {
       "kind": "itrocket",
       "url": "https://testnet.itrocket.net/celestia",
       "txPage": "https://testnet.itrocket.net/celestia/tx/${txHash}",

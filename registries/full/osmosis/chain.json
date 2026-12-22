@@ -692,7 +692,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/osmosis",
       "txPage": "https://www.mintscan.io/osmosis/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/osmosis/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/osmosis/address/${accountAddress}"
     },
     {
       "kind": "ping.pub",

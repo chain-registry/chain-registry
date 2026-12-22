@@ -99,12 +99,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://mintscan.io/persistence-testnet",
-      "txPage": "https://mintscan.io/persistence-testnet/txs/${txHash}",
-      "accountPage": "https://mintscan.io/persistence-testnet/account/${accountAddress}"
-    },
-    {
       "kind": "StakeFlow",
       "url": "https://stakeflow.io/persistence-testnet",
       "txPage": "https://stakeflow.io/persistence-testnet/transactions/${txHash}",

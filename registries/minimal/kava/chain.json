@@ -116,7 +116,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/kava",
       "txPage": "https://www.mintscan.io/kava/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/kava/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/kava/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

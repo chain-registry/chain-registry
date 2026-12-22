@@ -58,12 +58,6 @@
       "accountPage": "https://ezstaking.app/irisnet/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/iris",
-      "txPage": "https://www.mintscan.io/iris/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/iris/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/iris-network",
       "txPage": "https://ping.pub/iris-network/tx/${txHash}"

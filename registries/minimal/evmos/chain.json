@@ -239,12 +239,6 @@
       "accountPage": "https://ezstaking.app/evmos/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/evmos",
-      "txPage": "https://www.mintscan.io/evmos/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/evmos/accounts/${accountAddress}"
-    },
-    {
       "kind": "blockscout",
       "url": "https://evm.evmos.org",
       "txPage": "https://evm.evmos.org/tx/${txHash}"

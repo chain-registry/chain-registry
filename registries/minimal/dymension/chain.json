@@ -315,12 +315,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/dymension",
-      "txPage": "https://www.mintscan.io/dymension/tx/${txHash}",
-      "accountPage": "https://www.mintscan.io/dymension/account/${accountAddress}"
-    },
-    {
       "kind": "staking-explorer.com",
       "url": "https://staking-explorer.com/explorer/dymension",
       "txPage": "https://staking-explorer.com/transaction.php?chain=dymension&tx=${txHash}",

@@ -306,7 +306,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/band",
       "txPage": "https://www.mintscan.io/band/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/band/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/band/address/${accountAddress}"
     },
     {
       "kind": "ping.pub",

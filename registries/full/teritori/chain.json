@@ -297,12 +297,6 @@
       "txPage": "https://exp.utsa.tech/teritori/tx/${txHash}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/teritori",
-      "txPage": "https://www.mintscan.io/teritori/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/teritori/accounts/${accountAddress}"
-    },
-    {
       "kind": "TC Network",
       "url": "https://explorer.tcnetwork.io/teritori",
       "txPage": "https://explorer.tcnetwork.io/teritori/transaction/${txHash}"

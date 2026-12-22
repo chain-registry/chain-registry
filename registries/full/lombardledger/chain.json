@@ -64,7 +64,8 @@
     {
       "kind": "Mintscan",
       "url": "https://www.mintscan.io/lombard",
-      "txPage": "https://www.mintscan.io/lombard/tx/${txHash}"
+      "txPage": "https://www.mintscan.io/lombard/tx/${txHash}",
+      "accountPage": "https://www.mintscan.io/lombard/address/${accountAddress}"
     }
   ]
 }

@@ -87,12 +87,6 @@
       "kind": "ping.pub",
       "url": "https://testnet.ping.pub/test-core-1/",
       "txPage": "https://testnet.ping.pub/test-core-1/tx/${txHash}"
-    },
-    {
-      "kind": "mintscan",
-      "url": "https://mintscan.io/persistence-testnet",
-      "txPage": "https://mintscan.io/persistence-testnet/txs/${txHash}",
-      "accountPage": "https://mintscan.io/persistence-testnet/account/${accountAddress}"
     }
   ]
 }

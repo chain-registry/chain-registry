@@ -481,7 +481,7 @@
       "kind": "Mintscan",
       "url": "https://mintscan.io/archway/",
       "txPage": "https://mintscan.io/archway/transactions/${txHash}",
-      "accountPage": "https://mintscan.io/archway/accounts/${accountAddress}"
+      "accountPage": "https://mintscan.io/archway/address/${accountAddress}"
     },
     {
       "kind": "Silk Nodes",

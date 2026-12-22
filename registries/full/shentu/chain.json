@@ -283,7 +283,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/shentu",
       "txPage": "https://www.mintscan.io/shentu/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/shentu/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/shentu/address/${accountAddress}"
     },
     {
       "kind": "Shentu Explorer",

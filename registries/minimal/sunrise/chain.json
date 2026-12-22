@@ -77,9 +77,6 @@
         "address": "https://sunrise-rpc.synergynodes.com"
       },
       {
-        "address": "https://sunrise.rpc.m.anode.team"
-      },
-      {
         "address": "https://sunrise-rpc.stakeandrelax.net"
       },
       {
@@ -163,9 +160,6 @@
         "address": "https://sunrise-api.synergynodes.com"
       },
       {
-        "address": "https://sunrise.api.m.anode.team"
-      },
-      {
         "address": "https://sunrise-api.stakeandrelax.net"
       },
       {
@@ -235,9 +229,6 @@
       },
       {
         "address": "https://sunrise-grpc.synergynodes.com:443"
-      },
-      {
-        "address": "http://sunrise.grpc.m.anode.team"
       },
       {
         "address": "http://sunrise-grpc.stakeandrelax.net:28390"

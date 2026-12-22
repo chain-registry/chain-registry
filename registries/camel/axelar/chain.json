@@ -282,7 +282,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/axelar",
       "txPage": "https://www.mintscan.io/axelar/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/axelar/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/axelar/address/${accountAddress}"
     },
     {
       "kind": "explorers.guru",

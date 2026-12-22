@@ -175,11 +175,6 @@
       "accountPage": "https://nillion.explorers.guru/account/${accountAddress}"
     },
     {
-      "url": "https://www.mintscan.io/nillion",
-      "txPage": "https://www.mintscan.io/nillion/tx/${txHash}",
-      "accountPage": "https://www.mintscan.io/nillion/address/${accountAddress}"
-    },
-    {
       "kind": "NodeStake",
       "url": "https://explorer.nodestake.org/nillion/",
       "txPage": "https://explorer.nodestake.org/nillion/txs/${txHash}",

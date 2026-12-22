@@ -117,7 +117,8 @@
     {
       "kind": "Mintscan",
       "url": "https://mintscan.io/ics-testnet-provider",
-      "txPage": "https://mintscan.io/ics-testnet-provider/tx/${txHash}"
+      "txPage": "https://mintscan.io/ics-testnet-provider/tx/${txHash}",
+      "accountPage": "https://mintscan.io/ics-testnet-provider/address/${accountAddress}"
     },
     {
       "kind": "Ping.pub",

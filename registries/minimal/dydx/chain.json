@@ -127,7 +127,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/dydx",
       "txPage": "https://www.mintscan.io/dydx/txs/${txHash}",
-      "accountPage": "https://www.mintscan.io/dydx/account/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/dydx/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

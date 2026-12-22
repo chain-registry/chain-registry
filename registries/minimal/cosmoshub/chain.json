@@ -315,7 +315,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/cosmos",
       "txPage": "https://www.mintscan.io/cosmos/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/cosmos/accounts/${accountAddress}",
+      "accountPage": "https://www.mintscan.io/cosmos/address/${accountAddress}",
       "validatorPage": "https://www.mintscan.io/cosmos/validators/${validatorAddress}",
       "proposalPage": "https://www.mintscan.io/cosmos/proposals/${proposalId}",
       "blockPage": "https://www.mintscan.io/cosmos/blocks/${blockHeight}"

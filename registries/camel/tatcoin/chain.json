@@ -6,7 +6,7 @@
   "prettyName": "TatCoin",
   "status": "live",
   "networkType": "mainnet",
-  "website": "https://tat-coin.duckdns.org",
+  "website": "https://tatcoin.org",
   "explorers": [
     {
       "kind": "TatCoin Explorer",

@@ -81,7 +81,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/coreum-testnet",
       "txPage": "https://www.mintscan.io/coreum-testnet/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/coreum-testnet/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/coreum-testnet/address/${accountAddress}"
     }
   ]
 }

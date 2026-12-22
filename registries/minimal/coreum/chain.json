@@ -166,7 +166,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/coreum",
       "txPage": "https://www.mintscan.io/coreum/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/coreum/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/coreum/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

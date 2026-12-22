@@ -155,12 +155,6 @@
       "accountPage": "https://mars.explorers.guru/account/${accountAddress}"
     },
     {
-      "kind": "MintScan",
-      "url": "https://www.mintscan.io/mars-protocol",
-      "txPage": "https://www.mintscan.io/mars-protocol/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/mars-protocol/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/mars",
       "txPage": "https://ping.pub/mars/tx/${txHash}",

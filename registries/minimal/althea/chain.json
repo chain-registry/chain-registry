@@ -110,7 +110,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/althea",
       "txPage": "https://www.mintscan.io/althea/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/althea/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/althea/address/${accountAddress}"
     },
     {
       "kind": "Valopers",

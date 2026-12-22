@@ -78,12 +78,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/stafi",
-      "txPage": "https://www.mintscan.io/stafi/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/stafi/accounts/${accountAddress}"
-    },
-    {
       "kind": "ezstaking",
       "url": "https://ezstaking.app/stafihub",
       "txPage": "https://ezstaking.app/stafihub/txs/${txHash}",

@@ -115,12 +115,6 @@
       "accountPage": "https://bigdipper.live/desmos/accounts/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/desmos",
-      "txPage": "https://www.mintscan.io/desmos/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/desmos/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/desmos",
       "txPage": "https://ping.pub/desmos/tx/${txHash}"

@@ -150,9 +150,10 @@
   },
   "explorers": [
     {
-      "kind": "injectiveprotocol",
+      "kind": "mintscan",
       "url": "https://www.mintscan.io/injective-testnet/",
-      "txPage": "https://www.mintscan.io/injective-testnet/tx/${txHash}"
+      "txPage": "https://www.mintscan.io/injective-testnet/tx/${txHash}",
+      "accountPage": "https://www.mintscan.io/injective-testnet/address/${accountAddress}"
     }
   ]
 }

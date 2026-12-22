@@ -193,7 +193,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/mantra",
       "txPage": "https://mintscan.io/mantra/txs/${txHash}",
-      "accountPage": "https://mintscan.io/mantra/account/${accountAddress}"
+      "accountPage": "https://mintscan.io/mantra/address/${accountAddress}"
     },
     {
       "kind": "ITRocket",

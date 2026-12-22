@@ -274,7 +274,7 @@
       "kind": "Mintscan",
       "url": "https://www.mintscan.io/neutron",
       "txPage": "https://www.mintscan.io/neutron/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/neutron/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/neutron/address/${accountAddress}"
     },
     {
       "kind": "ezstaking",

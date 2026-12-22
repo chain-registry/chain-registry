@@ -163,7 +163,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/gravity-bridge",
       "txPage": "https://www.mintscan.io/gravity-bridge/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/gravity-bridge/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/gravity-bridge/address/${accountAddress}"
     },
     {
       "kind": "ping.pub",

@@ -118,11 +118,6 @@
   },
   "explorers": [
     {
-      "kind": "Mintscan",
-      "url": "https://mintscan.io/evmos-testnet",
-      "txPage": "https://mintscan.io/evmos-testnet/txs/${txHash}"
-    },
-    {
       "kind": "NodesGuru",
       "url": "https://testnet.evmos.explorers.guru/",
       "txPage": "https://testnet.evmos.explorers.guru/transaction/${txHash}"

@@ -167,7 +167,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/crypto-org",
       "txPage": "https://www.mintscan.io/crypto-org/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/crypto-org/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/crypto-org/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

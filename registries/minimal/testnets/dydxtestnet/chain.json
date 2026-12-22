@@ -88,7 +88,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/dydx-testnet",
       "txPage": "https://www.mintscan.io/dydx-testnet/txs/${txHash}",
-      "accountPage": "https://www.mintscan.io/dydx-testnet/account/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/dydx-testnet/address/${accountAddress}"
     },
     {
       "kind": "Valopers",

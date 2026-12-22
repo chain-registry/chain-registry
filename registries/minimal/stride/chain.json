@@ -245,12 +245,6 @@
       "accountPage": "https://explorer.stavr.tech/stride/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/stride",
-      "txPage": "https://www.mintscan.io/stride/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/stride/accounts/${accountAddress}"
-    },
-    {
       "kind": "atomscan",
       "url": "https://atomscan.com/stride",
       "txPage": "https://atomscan.com/stride/transactions/${txHash}",

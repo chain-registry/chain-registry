@@ -97,7 +97,7 @@
       "kind": "mintscan",
       "url": "https://mintscan.io/axelar-testnet",
       "txPage": "https://mintscan.io/axelar-testnet/txs/${txHash}",
-      "accountPage": "https://mintscan.io/axelar-testnet/account/${accountAddress}"
+      "accountPage": "https://mintscan.io/axelar-testnet/address/${accountAddress}"
     },
     {
       "kind": "Valopers",

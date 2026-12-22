@@ -119,7 +119,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/xpla",
       "txPage": "https://www.mintscan.io/xpla/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/xpla/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/xpla/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

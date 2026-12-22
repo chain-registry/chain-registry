@@ -166,7 +166,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/fetchai",
       "txPage": "https://www.mintscan.io/fetchai/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/fetchai/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/fetchai/address/${accountAddress}"
     },
     {
       "kind": "ezstaking",

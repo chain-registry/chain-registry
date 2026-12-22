@@ -84,12 +84,6 @@
       "accountPage": "https://ezstaking.app/assetmantle/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/asset-mantle",
-      "txPage": "https://www.mintscan.io/asset-mantle/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/asset-mantle/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://explorer.postcapitalist.io/AssetMantle",
       "txPage": "https://explorer.postcapitalist.io/AssetMantle/tx/${txHash}"

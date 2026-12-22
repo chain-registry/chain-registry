@@ -603,6 +603,12 @@
   },
   "explorers": [
     {
+      "kind": "mintscan",
+      "url": "https://www.mintscan.io/atomone",
+      "txPage": "https://www.mintscan.io/atomone/transactions/${txHash}",
+      "accountPage": "https://www.mintscan.io/atomone/address/${accountAddress}"
+    },
+    {
       "kind": "ping.pub",
       "url": "https://explorer.allinbits.com/atomone",
       "txPage": "https://explorer.allinbits.com/atomone/tx/${txHash}",

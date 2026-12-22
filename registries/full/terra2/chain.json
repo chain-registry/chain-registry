@@ -270,7 +270,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/terra",
       "txPage": "https://www.mintscan.io/terra/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/terra/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/terra/address/${accountAddress}"
     },
     {
       "kind": "Chainscope",

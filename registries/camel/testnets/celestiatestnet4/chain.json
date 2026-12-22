@@ -209,6 +209,12 @@
   ],
   "explorers": [
     {
+      "kind": "Mintscan",
+      "url": "https://mintscan.io/celestia-testnet",
+      "txPage": "https://mintscan.io/celestia-testnet/txs/${txHash}",
+      "accountPage": "https://mintscan.io/celestia-testnet/address/${accountAddress}"
+    },
+    {
       "kind": "Valopers",
       "url": "https://testnet.celestia.valopers.com/",
       "txPage": "https://testnet.celestia.valopers.com/transactions/${txHash}",

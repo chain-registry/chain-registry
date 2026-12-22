@@ -38,6 +38,9 @@
         "address": "https://26657.genesisl1.org"
       },
       {
+        "address": "https://rpc.lcserve.net"
+      },
+      {
         "address": "https://rpc.gl1infra.online"
       },
       {
@@ -52,6 +55,12 @@
         "address": "https://1317.genesisl1.org"
       },
       {
+        "address": "https://api1.lcserve.org"
+      },
+      {
+        "address": "https://lcd.lcserve.net"
+      },
+      {
         "address": "https://api.gl1infra.online"
       },
       {
@@ -63,6 +72,9 @@
         "address": "https://rpc.genesisl1.org"
       },
       {
+        "address": "https://evm.lcserve.net"
+      },
+      {
         "address": "https://evm.gl1infra.online"
       },
       {
@@ -71,7 +83,7 @@
     ],
     "grpc": [
       {
-        "address": "https://grpc.lcserve.net"
+        "address": "grpc.lcserve.net:10090"
       },
       {
         "address": "https://grpc.vicky.gl1infra.online"
@@ -107,6 +119,11 @@
       "accountPage": "https://exp.utsa.tech/genesis/account/${accountAddress}"
     },
     {
+      "kind": "UTSA",
+      "url": "https://explorer.utsa.tech/networks/genesisl1-mainnet",
+      "txPage": "https://explorer.utsa.tech/networks/genesisl1-mainnet/transactions/${txHash}"
+    },
+    {
       "kind": "ping.pub",
       "url": "https://explorer.stavr.tech/Genesisl1",
       "txPage": "https://explorer.stavr.tech/Genesisl1/tx/${txHash}",
@@ -117,6 +134,12 @@
       "url": "https://atomscan.com/genesisl1",
       "txPage": "https://atomscan.com/genesisl1/transactions/${txHash}",
       "accountPage": "https://atomscan.com/genesisl1/accounts/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/genesisl1/",
+      "txPage": "https://explorer.anode.team/main/genesisl1/transactions/${txHash}",
+      "accountPage": "https://explorer.anode.team/main/genesisl1/accounts/${accountAddress}"
     }
   ],
   "images": [

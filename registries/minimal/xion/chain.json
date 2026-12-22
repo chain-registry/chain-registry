@@ -19,6 +19,13 @@
         "lowGasPrice": 0.001,
         "averageGasPrice": 0.001,
         "highGasPrice": 0.01
+      },
+      {
+        "denom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+        "fixedMinGasPrice": 0.005,
+        "lowGasPrice": 0.005,
+        "averageGasPrice": 0.005,
+        "highGasPrice": 0.01
       }
     ]
   },
@@ -32,10 +39,14 @@
   "codebase": {
     "sdk": {
       "type": "cosmos",
-      "version": "v0.53.3"
+      "version": "v0.55.2",
+      "repo": "https://github.com/burnt-labs/cosmos-sdk",
+      "tag": "v0.55.2-xion.1"
     },
     "cosmwasm": {
-      "version": "v0.54.0",
+      "version": "v0.70.6",
+      "repo": "https://github.com/burnt-labs/wasmd",
+      "tag": "v0.70.6-xion.1",
       "enabled": true
     }
   },
@@ -112,7 +123,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/xion",
       "txPage": "https://www.mintscan.io/xion/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/xion/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/xion/address/${accountAddress}"
     },
     {
       "kind": "ping.pub",

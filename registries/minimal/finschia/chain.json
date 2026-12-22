@@ -65,12 +65,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/finschia",
-      "txPage": "https://www.mintscan.io/finschia/tx/${txHash}",
-      "accountPage": "https://www.mintscan.io/finschia/address/${accountAddress}"
-    },
-    {
       "kind": "ezstaking",
       "url": "https://ezstaking.app/finschia",
       "txPage": "https://ezstaking.app/finschia/txs/${txHash}",

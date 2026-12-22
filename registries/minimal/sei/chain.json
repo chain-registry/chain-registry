@@ -145,7 +145,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/sei",
       "txPage": "https://www.mintscan.io/sei/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/sei/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/sei/address/${accountAddress}"
     },
     {
       "kind": "ezstaking",

@@ -63,12 +63,7 @@
     ]
   },
   "explorers": [
-    {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/finschia-testnet",
-      "txPage": "https://www.mintscan.io/finschia-testnet/tx/${txHash}",
-      "accountPage": "https://www.mintscan.io/finschia-testnet/address/${accountAddress}"
-    }
+
   ],
   "images": [
     {

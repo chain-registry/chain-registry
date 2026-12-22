@@ -129,7 +129,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/akash",
       "txPage": "https://www.mintscan.io/akash/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/akash/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/akash/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

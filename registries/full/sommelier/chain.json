@@ -211,12 +211,6 @@
       "txPage": "https://sommscan.io"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/sommelier",
-      "txPage": "https://www.mintscan.io/sommelier/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/sommelier/accounts/${accountAddress}"
-    },
-    {
       "kind": "ezstaking",
       "url": "https://ezstaking.app/sommelier",
       "txPage": "https://ezstaking.app/sommelier/txs/${txHash}",

@@ -290,7 +290,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/injective",
       "txPage": "https://www.mintscan.io/injective/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/injective/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/injective/address/${accountAddress}"
     },
     {
       "kind": "staking-explorer.com",

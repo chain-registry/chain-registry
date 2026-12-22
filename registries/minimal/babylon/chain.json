@@ -100,7 +100,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/babylon",
       "txPage": "https://www.mintscan.io/babylon/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/babylon/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/babylon/address/${accountAddress}"
     },
     {
       "kind": "Nodes Guru",

@@ -65,12 +65,6 @@
       "url": "https://explorer.rs-testnet.polypore.xyz/pion-1",
       "txPage": "https://explorer.rs-testnet.polypore.xyz/pion-1/tx/${txHash}",
       "accountPage": "https://explorer.rs-testnet.polypore.xyz/baryon-1/account/${accountAddress}"
-    },
-    {
-      "kind": "Mintscan",
-      "url": "https://mintscan.io/neutron-testnet",
-      "txPage": "https://mintscan.io/neutron-testnet/txs/${txHash}",
-      "accountPage": "https://mintscan.io/neutron-testnet/account/${accountAddress}"
     }
   ],
   "images": [

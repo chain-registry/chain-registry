@@ -123,12 +123,6 @@
       "accountPage": "https://passage.aneka.io/accounts/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/passage",
-      "txPage": "https://www.mintscan.io/passage/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/passage/accounts/${accountAddress}"
-    },
-    {
       "kind": "ezstaking",
       "url": "https://ezstaking.app/passage",
       "txPage": "https://ezstaking.app/passage/txs/${txHash}",

@@ -99,12 +99,6 @@
       "accountPage": "https://ezstaking.app/nyx/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/nyx",
-      "txPage": "https://www.mintscan.io/nyx/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/nyx/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/nyx",
       "txPage": "https://ping.pub/nyx/tx/${txHash}"

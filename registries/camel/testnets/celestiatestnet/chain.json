@@ -48,10 +48,6 @@
     ]
   },
   "explorers": [
-    {
-      "kind": "Mintscan",
-      "url": "https://mintscan.io/celestia-incentivized-testnet",
-      "txPage": "https://mintscan.io/celestia-incentivized-testnet/txs/${txHash}"
-    }
+
   ]
 }

@@ -79,7 +79,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/mantra-testnet",
       "txPage": "https://mintscan.io/mantra-testnet/txs/${txHash}",
-      "accountPage": "https://mintscan.io/mantra-testnet/account/${accountAddress}"
+      "accountPage": "https://mintscan.io/mantra-testnet/address/${accountAddress}"
     },
     {
       "kind": "mantrascan",

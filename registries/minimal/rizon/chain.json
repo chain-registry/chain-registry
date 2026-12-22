@@ -74,12 +74,6 @@
       "accountPage": "https://ezstaking.app/rizon/account/${accountAddress}"
     },
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/rizon",
-      "txPage": "https://www.mintscan.io/rizon/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/rizon/accounts/${accountAddress}"
-    },
-    {
       "kind": "ping.pub",
       "url": "https://ping.pub/rizon",
       "txPage": "https://ping.pub/rizon/tx/${txHash}"

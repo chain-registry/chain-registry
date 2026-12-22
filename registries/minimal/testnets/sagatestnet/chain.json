@@ -55,12 +55,7 @@
     ]
   },
   "explorers": [
-    {
-      "kind": "mintscan",
-      "url": "https://mintscan.io/saga-testnet",
-      "txPage": "https://www.mintscan.io/saga-testnet/tx/${txHash}",
-      "accountPage": "https://mintscan.io/saga-testnet/address/${accountAddress}"
-    }
+
   ],
   "images": [
     {

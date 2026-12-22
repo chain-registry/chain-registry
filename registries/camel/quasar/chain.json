@@ -258,12 +258,6 @@
   },
   "explorers": [
     {
-      "kind": "mintscan",
-      "url": "https://www.mintscan.io/quasar",
-      "txPage": "https://www.mintscan.io/quasar/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/quasar/accounts/${accountAddress}"
-    },
-    {
       "kind": "ezstaking",
       "url": "https://ezstaking.app/quasar",
       "txPage": "https://ezstaking.app/quasar/txs/${txHash}",

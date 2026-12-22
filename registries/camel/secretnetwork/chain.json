@@ -185,7 +185,7 @@
       "kind": "mintscan",
       "url": "https://www.mintscan.io/secret",
       "txPage": "https://www.mintscan.io/secret/transactions/${txHash}",
-      "accountPage": "https://www.mintscan.io/secret/accounts/${accountAddress}"
+      "accountPage": "https://www.mintscan.io/secret/address/${accountAddress}"
     },
     {
       "kind": "atomscan",

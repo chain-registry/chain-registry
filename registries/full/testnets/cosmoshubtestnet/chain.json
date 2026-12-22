@@ -153,11 +153,6 @@
   },
   "explorers": [
     {
-      "kind": "Mintscan",
-      "url": "https://mintscan.io/cosmoshub-testnet",
-      "txPage": "https://mintscan.io/cosmoshub-testnet/txs/${txHash}"
-    },
-    {
       "kind": "Big Dipper",
       "url": "https://explorer.theta-testnet.polypore.xyz/",
       "txPage": "https://explorer.theta-testnet.polypore.xyz/transactions/${txHash}"
