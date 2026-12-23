@@ -1,0 +1,89 @@
+{
+  "$schema": "../assetlist.schema.json",
+  "chainName": "logchain",
+  "assets": [
+    {
+      "description": "The native staking and gas currency of LOG Chain.",
+      "assetType": "sdk.coin",
+      "denomUnits": [
+        {
+          "denom": "alog",
+          "exponent": 0
+        },
+        {
+          "denom": "log",
+          "exponent": 18
+        }
+      ],
+      "base": "alog",
+      "name": "LOG",
+      "display": "log",
+      "symbol": "LOG"
+    },
+    {
+      "description": "Wrapped LOG (ERC-20) on LOG Chain.",
+      "assetType": "erc20",
+      "address": "0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584",
+      "denomUnits": [
+        {
+          "denom": "0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584",
+          "exponent": 0
+        },
+        {
+          "denom": "wlog",
+          "exponent": 18
+        }
+      ],
+      "base": "0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584",
+      "name": "Wrapped LOG",
+      "display": "wlog",
+      "symbol": "WLOG",
+      "traces": [
+        {
+          "type": "wrapped",
+          "counterparty": {
+            "chainName": "logchain",
+            "baseDenom": "alog"
+          },
+          "chain": {
+            "contract": "0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584"
+          },
+          "provider": "LOG Chain"
+        }
+      ]
+    },
+    {
+      "description": "USD Coin issued natively on Injective by Circle",
+      "assetType": "ics20",
+      "denomUnits": [
+        {
+          "denom": "ibc/14769705A983F0CFD52C8574DC283FAA69626BD371C18CCD0F60F1714B1790B8",
+          "exponent": 0
+        },
+        {
+          "denom": "usdc",
+          "exponent": 6
+        }
+      ],
+      "base": "ibc/14769705A983F0CFD52C8574DC283FAA69626BD371C18CCD0F60F1714B1790B8",
+      "name": "Injective USDC",
+      "display": "usdc",
+      "symbol": "USDC.inj",
+      "coingeckoId": "usd-coin",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "injective",
+            "baseDenom": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a",
+            "channelId": "channel-515"
+          },
+          "chain": {
+            "channelId": "channel-0",
+            "path": "transfer/channel-0/erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a"
+          }
+        }
+      ]
+    }
+  ]
+}

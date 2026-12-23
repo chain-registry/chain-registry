@@ -1,0 +1,88 @@
+{
+  "$schema": "../chain.schema.json",
+  "chainName": "logchain",
+  "networkType": "mainnet",
+  "website": "https://uselog.xyz/",
+  "prettyName": "LOG Chain",
+  "chainType": "cosmos",
+  "chainId": "logchain-1",
+  "bech32Prefix": "log",
+  "keyAlgos": [
+    "ethsecp256k1"
+  ],
+  "extraCodecs": [
+    "ethermint"
+  ],
+  "slip44": 60,
+  "fees": {
+    "feeTokens": [
+      {
+        "denom": "alog",
+        "fixedMinGasPrice": 1000000000,
+        "lowGasPrice": 1500000000,
+        "averageGasPrice": 2500000000,
+        "highGasPrice": 5000000000
+      }
+    ]
+  },
+  "staking": {
+    "stakingTokens": [
+      {
+        "denom": "alog"
+      }
+    ]
+  },
+  "codebase": {
+    "sdk": {
+      "type": "cosmos",
+      "version": "v0.54.3"
+    }
+  },
+  "apis": {
+    "rpc": [
+      {
+        "address": "https://cosmos-rpc.uselog.xyz"
+      }
+    ],
+    "rest": [
+      {
+        "address": "https://api.uselog.xyz"
+      }
+    ],
+    "evmHttpJsonrpc": [
+      {
+        "address": "https://rpc.uselog.xyz"
+      }
+    ],
+    "wss": [
+      {
+        "address": "wss://cosmos-rpc.uselog.xyz/websocket"
+      }
+    ]
+  },
+  "explorers": [
+    {
+      "kind": "blockscout",
+      "url": "https://scan.uselog.xyz/",
+      "txPage": "https://scan.uselog.xyz/tx/${txHash}",
+      "accountPage": "https://scan.uselog.xyz/address/${accountAddress}"
+    },
+    {
+      "kind": "ping.pub",
+      "url": "https://cosmos.explorer.uselog.xyz/logchain",
+      "txPage": "https://cosmos.explorer.uselog.xyz/logchain/tx/${txHash}",
+      "accountPage": "https://cosmos.explorer.uselog.xyz/logchain/account/${accountAddress}"
+    },
+    {
+      "kind": "EVM",
+      "url": "https://explorer.uselog.xyz/",
+      "txPage": "https://explorer.uselog.xyz/tx/${txHash}",
+      "accountPage": "https://explorer.uselog.xyz/address/${accountAddress}"
+    }
+  ],
+  "images": [
+    {
+      "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/logchain/images/log.png"
+    }
+  ]
+}
