@@ -61,6 +61,9 @@
       },
       {
         "address": "https://rpc.lumen.indonode.net"
+      },
+      {
+        "address": "https://lumen.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -87,6 +90,9 @@
       },
       {
         "address": "https://api.lumen.indonode.net"
+      },
+      {
+        "address": "https://lumen.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -104,6 +110,9 @@
       },
       {
         "address": "lumen-grpc.tintonode.win:443"
+      },
+      {
+        "address": "lumen.grpc.m.anode.team:443"
       }
     ]
   },
@@ -167,6 +176,12 @@
     {
       "kind": "NodeSafe",
       "url": "https://explorer.nodesafe-app.xyz/lumen/staking"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/lumen/",
+      "txPage": "https://explorer.anode.team/main/lumen/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/lumen/account/${accountAddress}/"
     }
   ],
   "images": [

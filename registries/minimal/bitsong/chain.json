@@ -71,6 +71,9 @@
       },
       {
         "address": "https://bitsong-rpc.tothemars.network:443"
+      },
+      {
+        "address": "https://bitsong.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -103,6 +106,9 @@
       },
       {
         "address": "https://bitsong-api.tothemars.network:443"
+      },
+      {
+        "address": "https://bitsong.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -120,6 +126,9 @@
       },
       {
         "address": "bitsong-grpc.tothemars.network:60290"
+      },
+      {
+        "address": "bitsong.grpc.m.anode.team:443"
       }
     ]
   },
@@ -152,6 +161,12 @@
       "url": "https://explorer.stavr.tech/Bitsong",
       "txPage": "https://explorer.stavr.tech/Bitsong/tx/${txHash}",
       "accountPage": "https://explorer.stavr.tech/Bitsong/account/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/bitsong/",
+      "txPage": "https://explorer.anode.team/main/bitsong/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/bitsong/account/${accountAddress}/"
     }
   ],
   "images": [

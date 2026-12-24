@@ -59,6 +59,9 @@
       },
       {
         "address": "https://althea-api.polkachu.com"
+      },
+      {
+        "address": "https://althea.api.m.anode.team"
       }
     ],
     "rpc": [
@@ -82,6 +85,9 @@
       },
       {
         "address": "https://althea-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://althea.rpc.m.anode.team"
       }
     ],
     "grpc": [
@@ -96,6 +102,9 @@
       },
       {
         "address": "althea-grpc.polkachu.com:12490"
+      },
+      {
+        "address": "althea.grpc.m.anode.team:443"
       }
     ]
   },
@@ -129,6 +138,12 @@
       "url": "https://validatorinfo.com/networks/althea/overview",
       "validatorPage": "https://validatorinfo.com/networks/althea/validators",
       "proposalPage": "https://validatorinfo.com/networks/althea/governance"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/althea/",
+      "txPage": "https://explorer.anode.team/main/althea/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/althea/account/${accountAddress}/"
     }
   ]
 }

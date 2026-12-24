@@ -71,6 +71,9 @@
       },
       {
         "address": "https://shentu-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://shentu.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -112,6 +115,9 @@
       },
       {
         "address": "https://shentu.api.pocket.network"
+      },
+      {
+        "address": "https://shentu.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -144,6 +150,9 @@
       },
       {
         "address": "shentu-mainnet-grpc.shazoes.xyz:9090"
+      },
+      {
+        "address": "shentu.grpc.m.anode.team:443"
       }
     ]
   },
@@ -219,6 +228,12 @@
       "validatorPage": "https://explorer.kynraze.com/shentu/validators/${validatorAddress}",
       "proposalPage": "https://explorer.kynraze.com/shentu/gov/${proposalId}",
       "blockPage": "https://explorer.kynraze.com/shentu/blocks/${blockHeight}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/shentu/",
+      "txPage": "https://explorer.anode.team/main/shentu/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/shentu/account/${accountAddress}/"
     }
   ],
   "images": [

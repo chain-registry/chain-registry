@@ -77,6 +77,9 @@
       },
       {
         "address": "https://haqq-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://haqq.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -115,6 +118,9 @@
       },
       {
         "address": "https://haqq-api.polkachu.com"
+      },
+      {
+        "address": "https://haqq.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -153,6 +159,9 @@
       },
       {
         "address": "haqq-grpc.polkachu.com:24090"
+      },
+      {
+        "address": "haqq.grpc.m.anode.team:443"
       }
     ],
     "evmHttpJsonrpc": [
@@ -213,6 +222,12 @@
       "kind": "🔥STAVR🔥 Explorer",
       "url": "https://explorer.stavr.tech/HAQQ-Mainnet",
       "txPage": "https://explorer.stavr.tech/HAQQ-Mainnet/tx/${txHash}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/haqq/",
+      "txPage": "https://explorer.anode.team/main/haqq/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/haqq/account/${accountAddress}/"
     }
   ],
   "images": [

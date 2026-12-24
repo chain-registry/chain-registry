@@ -58,6 +58,9 @@
       },
       {
         "address": "https://impacthub_mainnet_rpc.chain.whenmoonwhenlambo.money"
+      },
+      {
+        "address": "https://ixo.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -81,6 +84,9 @@
       },
       {
         "address": "https://impacthub_mainnet_api.chain.whenmoonwhenlambo.money"
+      },
+      {
+        "address": "https://ixo.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -89,6 +95,9 @@
       },
       {
         "address": "impacthub.lavenderfive.com:443"
+      },
+      {
+        "address": "ixo.grpc.m.anode.team:443"
       }
     ]
   },
@@ -121,6 +130,12 @@
       "url": "https://atomscan.com/ixo",
       "txPage": "https://atomscan.com/ixo/transactions/${txHash}",
       "accountPage": "https://atomscan.com/ixo/accounts/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/ixo/",
+      "txPage": "https://explorer.anode.team/main/ixo/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/ixo/account/${accountAddress}/"
     }
   ],
   "images": [

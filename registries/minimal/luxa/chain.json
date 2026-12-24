@@ -90,10 +90,10 @@
       "accountPage": "https://explorer.utsa.tech/networks/luxa-mainnet/accounts/${accountAddress}"
     },
     {
-      "kind": "AlxVoy ⚡ ANODE.TEAM",
-      "url": "https://explorer.anode.team/main/luxa",
-      "txPage": "https://explorer.anode.team/main/luxa/tx/${txHash}",
-      "accountPage": "https://explorer.anode.team/main/luxa/account/${accountAddress}"
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/luxa/",
+      "txPage": "https://explorer.anode.team/main/luxa/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/luxa/account/${accountAddress}/"
     }
   ],
   "images": [

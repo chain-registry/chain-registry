@@ -52,6 +52,9 @@
       },
       {
         "address": "https://rpc-mucoin.onenov.xyz"
+      },
+      {
+        "address": "https://mucoin.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -63,11 +66,17 @@
       },
       {
         "address": "https://api-mucoin.onenov.xyz"
+      },
+      {
+        "address": "https://mucoin.api.m.anode.team"
       }
     ],
     "grpc": [
       {
         "address": "grpc-mucoin.nodesafe-app.xyz:443"
+      },
+      {
+        "address": "mucoin.grpc.m.anode.team:443"
       }
     ]
   },
@@ -79,6 +88,12 @@
     {
       "kind": "UTSA Explorer",
       "url": "https://explorer.utsa.tech/networks/mucoin-mainnet"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/mucoin/",
+      "txPage": "https://explorer.anode.team/main/mucoin/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/mucoin/account/${accountAddress}/"
     }
   ]
 }

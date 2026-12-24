@@ -67,6 +67,9 @@
       },
       {
         "address": "https://rpc.axone.indonode.net"
+      },
+      {
+        "address": "https://axone.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -96,6 +99,9 @@
       },
       {
         "address": "https://api.axone.indonode.net"
+      },
+      {
+        "address": "https://axone.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -119,6 +125,9 @@
       },
       {
         "address": "https://grpc.axone.cumulo.com.es"
+      },
+      {
+        "address": "axone.grpc.m.anode.team:443"
       }
     ]
   },
@@ -140,6 +149,12 @@
       "url": "https://validatorinfo.com/networks/axone/overview",
       "validatorPage": "https://validatorinfo.com/networks/axone/validators",
       "proposalPage": "https://validatorinfo.com/networks/axone/governance"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/axone/",
+      "txPage": "https://explorer.anode.team/main/axone/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/axone/account/${accountAddress}/"
     }
   ],
   "images": [

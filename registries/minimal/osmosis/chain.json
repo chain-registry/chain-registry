@@ -361,6 +361,9 @@
       },
       {
         "address": "https://osmosis-mainnet-rpc.crouton.digital"
+      },
+      {
+        "address": "https://osmosis.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -414,6 +417,9 @@
       },
       {
         "address": "https://osmosis-mainnet-api.crouton.digital"
+      },
+      {
+        "address": "https://osmosis.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -443,6 +449,9 @@
       },
       {
         "address": "osmosis-mainnet-grpc.crouton.digital:12590"
+      },
+      {
+        "address": "osmosis.grpc.m.anode.team:443"
       }
     ]
   },
@@ -540,6 +549,12 @@
       "validatorPage": "https://explorer.kynraze.com/osmosis/validators/${validatorAddress}",
       "proposalPage": "https://explorer.kynraze.com/osmosis/gov/${proposalId}",
       "blockPage": "https://explorer.kynraze.com/osmosis/blocks/${blockHeight}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/osmosis/",
+      "txPage": "https://explorer.anode.team/main/osmosis/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/osmosis/account/${accountAddress}/"
     }
   ]
 }

@@ -90,6 +90,9 @@
       },
       {
         "address": "https://aura-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://aura.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -137,6 +140,9 @@
       },
       {
         "address": "https://aura-api.polkachu.com"
+      },
+      {
+        "address": "https://aura.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -181,6 +187,9 @@
       },
       {
         "address": "aura-grpc.polkachu.com:21790"
+      },
+      {
+        "address": "aura.grpc.m.anode.team:443"
       }
     ]
   },
@@ -232,6 +241,12 @@
       "url": "https://explorer.stakr.space/aura/",
       "txPage": "https://explorer.stakr.space/aura/tx/${txHash}",
       "accountPage": "https://explorer.stakr.space/aura/account/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/aura/",
+      "txPage": "https://explorer.anode.team/main/aura/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/aura/account/${accountAddress}/"
     }
   ],
   "images": [

@@ -104,6 +104,9 @@
       },
       {
         "address": "https://persistence-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://persistence.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -163,6 +166,9 @@
       },
       {
         "address": "https://persistence.api.pocket.network"
+      },
+      {
+        "address": "https://persistence.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -210,6 +216,9 @@
       },
       {
         "address": "https://persistence-grpc.highstakes.ch"
+      },
+      {
+        "address": "persistence.grpc.m.anode.team:443"
       }
     ]
   },
@@ -264,6 +273,12 @@
       "url": "https://moon-runners.net/persistence/mainnet",
       "txPage": "https://moon-runners.net/persistence/mainnet/finder?search=${txHash}",
       "accountPage": "https://moon-runners.net/persistence/mainnet/finder?search=${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/persistence/",
+      "txPage": "https://explorer.anode.team/main/persistence/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/persistence/account/${accountAddress}/"
     }
   ],
   "images": [

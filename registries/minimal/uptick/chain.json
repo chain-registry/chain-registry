@@ -64,6 +64,9 @@
       },
       {
         "address": "https://rpc.uptick.citizenweb3.com"
+      },
+      {
+        "address": "https://uptick.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -93,6 +96,9 @@
       },
       {
         "address": "https://api.uptick.citizenweb3.com"
+      },
+      {
+        "address": "https://uptick.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -116,6 +122,9 @@
       },
       {
         "address": "grpc.uptick.citizenweb3.com:443"
+      },
+      {
+        "address": "uptick.grpc.m.anode.team:443"
       }
     ],
     "evmHttpJsonrpc": [
@@ -172,6 +181,12 @@
       "url": "https://validatorinfo.com/networks/uptick/overview",
       "validatorPage": "https://validatorinfo.com/networks/uptick/validators",
       "proposalPage": "https://validatorinfo.com/networks/uptick/governance"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/uptick/",
+      "txPage": "https://explorer.anode.team/main/uptick/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/uptick/account/${accountAddress}/"
     }
   ],
   "images": [

@@ -279,7 +279,7 @@
         "address": "http://gitopia-rpc.stakeangle.com:41390"
       },
       {
-        "address": "https://gitopia.grpc.m.anode.team"
+        "address": "gitopia.grpc.m.anode.team:443"
       },
       {
         "address": "https://grpc.gitopia.sbgid.com"
@@ -390,10 +390,10 @@
       "accountPage": "https://exp.stakevillage.net/gitopia/account/${accountAddress}"
     },
     {
-      "kind": "AlxVoy ⚡ ANODE.TEAM",
-      "url": "https://main.anode.team/gitopia",
-      "txPage": "https://main.anode.team/gitopia/tx/${txHash}",
-      "accountPage": "https://main.anode.team/gitopia/account/${accountAddress}"
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/gitopia/",
+      "txPage": "https://explorer.anode.team/main/gitopia/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/gitopia/account/${accountAddress}/"
     },
     {
       "kind": "L0vd.com ❤️",

@@ -43,6 +43,9 @@
       },
       {
         "address": "https://terp.rpc.nodex.one:443"
+      },
+      {
+        "address": "https://terp.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -57,6 +60,9 @@
       },
       {
         "address": "https://terp.api.m.stavr.tech"
+      },
+      {
+        "address": "https://terp.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -71,6 +77,9 @@
       },
       {
         "address": "https://terp.grpc.nodex.one:443"
+      },
+      {
+        "address": "terp.grpc.m.anode.team:443"
       }
     ]
   },
@@ -92,6 +101,12 @@
       "url": "https://explorer.stavr.tech/Terp-Mainnet",
       "txPage": "https://explorer.stavr.tech/Terp-Mainnet/tx/${txHash}",
       "accountPage": "https://explorer.stavr.tech/Terp-Mainnet/account/{$accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/terp/",
+      "txPage": "https://explorer.anode.team/main/terp/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/terp/account/${accountAddress}/"
     }
   ],
   "images": [

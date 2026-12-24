@@ -74,6 +74,9 @@
       },
       {
         "address": "https://cheqd-mainnet-rpc.crouton.digital"
+      },
+      {
+        "address": "https://cheqd.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -115,6 +118,9 @@
       },
       {
         "address": "https://cheqd-mainnet-api.crouton.digital"
+      },
+      {
+        "address": "https://cheqd.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -147,6 +153,9 @@
       },
       {
         "address": "cheqd-mainnet-grpc.crouton.digital:16190"
+      },
+      {
+        "address": "cheqd.grpc.m.anode.team:443"
       }
     ]
   },
@@ -221,6 +230,12 @@
       "validatorPage": "https://explorer.kynraze.com/cheqd/validators/${validatorAddress}",
       "proposalPage": "https://explorer.kynraze.com/cheqd/gov/${proposalId}",
       "blockPage": "https://explorer.kynraze.com/cheqd/blocks/${blockHeight}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/cheqd/",
+      "txPage": "https://explorer.anode.team/main/cheqd/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/cheqd/account/${accountAddress}/"
     }
   ],
   "images": [

@@ -208,10 +208,10 @@
       "accountPage": "https://explorer.nodesafe-app.xyz/epix/account/${accountAddress}"
     },
     {
-      "kind": "AlxVoy ⚡ ANODE.TEAM",
+      "kind": "ANODE.TEAM",
       "url": "https://explorer.anode.team/main/epix/",
-      "txPage": "https://explorer.anode.team/main/epix/tx/${txHash}",
-      "accountPage": "https://explorer.anode.team/main/epix/account/${accountAddress}"
+      "txPage": "https://explorer.anode.team/main/epix/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/epix/account/${accountAddress}/"
     }
   ],
   "images": [

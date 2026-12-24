@@ -75,9 +75,10 @@
   },
   "explorers": [
     {
-      "kind": "AlxVoy ⚡ ANODE.TEAM",
-      "url": "https://main.anode.team/bitcanna",
-      "txPage": "https://main.anode.team/bitcanna/tx/${txHash}"
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/bitcanna/",
+      "txPage": "https://explorer.anode.team/main/bitcanna/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/bitcanna/account/${accountAddress}/"
     },
     {
       "kind": "atomscan",

@@ -94,6 +94,9 @@
       },
       {
         "address": "https://jackal-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://jackal.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -147,6 +150,9 @@
       },
       {
         "address": "https://jackal.api.pocket.network"
+      },
+      {
+        "address": "https://jackal.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -188,6 +194,9 @@
       },
       {
         "address": "grpc.jackal.mathnodes.com:443"
+      },
+      {
+        "address": "jackal.grpc.m.anode.team:443"
       }
     ]
   },
@@ -238,6 +247,12 @@
       "url": "https://mainnet.whispernode.com/jackal",
       "txPage": "https://mainnet.whispernode.com/jackal/tx/${txHash}",
       "accountPage": "https://mainnet.whispernode.com/jackal/account/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/jackal/",
+      "txPage": "https://explorer.anode.team/main/jackal/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/jackal/account/${accountAddress}/"
     }
   ],
   "images": [

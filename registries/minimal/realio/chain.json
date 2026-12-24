@@ -75,6 +75,9 @@
       },
       {
         "address": "https://realio-rpc.kynraze.com"
+      },
+      {
+        "address": "https://realio.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -113,6 +116,9 @@
       },
       {
         "address": "https://realio-api.kynraze.com"
+      },
+      {
+        "address": "https://realio.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -142,6 +148,9 @@
       },
       {
         "address": "realio-grpc.kynraze.com:443"
+      },
+      {
+        "address": "realio.grpc.m.anode.team:443"
       }
     ],
     "evmHttpJsonrpc": [
@@ -216,6 +225,12 @@
       "validatorPage": "https://explorer.kynraze.com/realio/validators/${validatorAddress}",
       "proposalPage": "https://explorer.kynraze.com/realio/gov/${proposalId}",
       "blockPage": "https://explorer.kynraze.com/realio/blocks/${blockHeight}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/realio/",
+      "txPage": "https://explorer.anode.team/main/realio/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/realio/account/${accountAddress}/"
     }
   ],
   "images": [

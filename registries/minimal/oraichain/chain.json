@@ -85,6 +85,9 @@
       },
       {
         "address": "https://oraichain-rpc.kynraze.com"
+      },
+      {
+        "address": "https://oraichain.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -120,6 +123,9 @@
       },
       {
         "address": "https://oraichain-api.kynraze.com"
+      },
+      {
+        "address": "https://oraichain.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -155,6 +161,9 @@
       },
       {
         "address": "oraichain-grpc.kynraze.com:443"
+      },
+      {
+        "address": "oraichain.grpc.m.anode.team:443"
       }
     ]
   },
@@ -210,6 +219,12 @@
       "url": "https://moon-runners.net/oraichain/mainnet",
       "txPage": "https://moon-runners.net/oraichain/mainnet/finder?search=${txHash}",
       "accountPage": "https://moon-runners.net/oraichain/mainnet/finder?search=${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/oraichain/",
+      "txPage": "https://explorer.anode.team/main/oraichain/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/oraichain/account/${accountAddress}/"
     }
   ],
   "images": [

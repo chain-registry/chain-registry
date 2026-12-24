@@ -39,16 +39,25 @@
       },
       {
         "address": "http://arkh.rpc.wellnode.net:26657/"
+      },
+      {
+        "address": "https://arkh.rpc.m.anode.team"
       }
     ],
     "rest": [
       {
         "address": "https://arkhadian-mainnet-api.bonynode.online/"
+      },
+      {
+        "address": "https://arkh.api.m.anode.team"
       }
     ],
     "grpc": [
       {
         "address": "https://arkhadian-mainnet-grpc.bonynode.online/"
+      },
+      {
+        "address": "arkh.grpc.m.anode.team:443"
       }
     ]
   },
@@ -57,6 +66,12 @@
       "kind": "BonyNode Explorer",
       "url": "https://explorer.bonynode.online/arkhadian",
       "txPage": "https://explorer.bonynode.online/arkhadian/tx/${txHash}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/arkh/",
+      "txPage": "https://explorer.anode.team/main/arkh/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/arkh/account/${accountAddress}/"
     }
   ],
   "images": [

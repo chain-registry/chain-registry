@@ -57,6 +57,9 @@
       },
       {
         "address": "https://firmachain-rpc.polkachu.com:443"
+      },
+      {
+        "address": "https://firmachain.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -83,6 +86,9 @@
       },
       {
         "address": "https://firmachain-api.polkachu.com"
+      },
+      {
+        "address": "https://firmachain.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -100,6 +106,9 @@
       },
       {
         "address": "firmachain-grpc.polkachu.com:16490"
+      },
+      {
+        "address": "firmachain.grpc.m.anode.team:443"
       }
     ]
   },
@@ -149,6 +158,12 @@
       "url": "https://explorer.whenmoonwhenlambo.money/firmachain",
       "txPage": "https://explorer.whenmoonwhenlambo.money/firmachain/tx/${txHash}",
       "accountPage": "https://explorer.whenmoonwhenlambo.money/firmachain/account/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/firmachain/",
+      "txPage": "https://explorer.anode.team/main/firmachain/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/firmachain/account/${accountAddress}/"
     }
   ],
   "images": [

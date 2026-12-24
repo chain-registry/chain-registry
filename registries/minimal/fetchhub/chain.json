@@ -76,6 +76,9 @@
       },
       {
         "address": "https://fetchhub-rpc.kleomedes.network"
+      },
+      {
+        "address": "https://fetch.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -126,6 +129,9 @@
       },
       {
         "address": "https://fetchhub-api.kleomedes.network"
+      },
+      {
+        "address": "https://fetch.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -158,6 +164,9 @@
       },
       {
         "address": "https://fetch-grpc.highstakes.ch"
+      },
+      {
+        "address": "fetch.grpc.m.anode.team:443"
       }
     ]
   },
@@ -230,6 +239,12 @@
       "url": "https://moon-runners.net/fetchhub/mainnet",
       "txPage": "https://moon-runners.net/fetchhub/mainnet/finder?search=${txHash}",
       "accountPage": "https://moon-runners.net/fetchhub/mainnet/finder?search=${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/fetch/",
+      "txPage": "https://explorer.anode.team/main/fetch/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/fetch/account/${accountAddress}/"
     }
   ],
   "images": [

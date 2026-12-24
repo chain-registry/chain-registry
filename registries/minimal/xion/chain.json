@@ -41,7 +41,7 @@
       "type": "cosmos",
       "version": "v0.55.2",
       "repo": "https://github.com/burnt-labs/cosmos-sdk",
-      "tag": "v0.55.2-xion.1"
+      "tag": "v0.55.2-xion.2"
     },
     "cosmwasm": {
       "version": "v0.70.6",

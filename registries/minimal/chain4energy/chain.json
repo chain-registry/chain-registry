@@ -258,7 +258,7 @@
         "address": "https://grpc-c4e.theamsolutions.info:9391"
       },
       {
-        "address": "https://c4e.grpc.m.anode.team"
+        "address": "c4e.grpc.m.anode.team:443"
       },
       {
         "address": "https://c4e-grpc.validatrium.club"
@@ -362,9 +362,10 @@
       "txPage": "https://explorer.theamsolutions.info/c4e-main/transactions/${txHash}"
     },
     {
-      "kind": "AlxVoy ⚡ ANODE.TEAM Explorer",
-      "url": "https://main.anode.team/c4e",
-      "txPage": "https://main.anode.team/c4e/tx/${txHash}"
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/c4e/",
+      "txPage": "https://explorer.anode.team/main/c4e/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/c4e/account/${accountAddress}/"
     },
     {
       "kind": "ScanRun",

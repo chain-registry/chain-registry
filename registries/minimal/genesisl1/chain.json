@@ -45,6 +45,9 @@
       },
       {
         "address": "https://rpc.vicky.gl1infra.online"
+      },
+      {
+        "address": "https://genesisl1.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -65,6 +68,9 @@
       },
       {
         "address": "https://api.vicky.gl1infra.online"
+      },
+      {
+        "address": "https://genesisl1.api.m.anode.team"
       }
     ],
     "evmHttpJsonrpc": [
@@ -90,6 +96,9 @@
       },
       {
         "address": "https://grpc.gl1infra.online"
+      },
+      {
+        "address": "genesisl1.grpc.m.anode.team:443"
       }
     ]
   },

@@ -48,6 +48,9 @@
       },
       {
         "address": "https://beezee_mainnet_rpc.chain.whenmoonwhenlambo.money"
+      },
+      {
+        "address": "https://beezee.rpc.m.anode.team"
       }
     ],
     "rest": [
@@ -62,6 +65,9 @@
       },
       {
         "address": "https://beezee_mainnet_api.chain.whenmoonwhenlambo.money"
+      },
+      {
+        "address": "https://beezee.api.m.anode.team"
       }
     ],
     "grpc": [
@@ -73,6 +79,9 @@
       },
       {
         "address": "grpc-2.getbze.com:9099"
+      },
+      {
+        "address": "beezee.grpc.m.anode.team:443"
       }
     ]
   },
@@ -106,6 +115,12 @@
       "url": "https://explorer.whenmoonwhenlambo.money/beezee",
       "txPage": "https://explorer.whenmoonwhenlambo.money/beezee/tx/${txHash}",
       "accountPage": "https://explorer.whenmoonwhenlambo.money/beezee/account/${accountAddress}"
+    },
+    {
+      "kind": "ANODE.TEAM",
+      "url": "https://explorer.anode.team/main/beezee/",
+      "txPage": "https://explorer.anode.team/main/beezee/tx/${txHash}/",
+      "accountPage": "https://explorer.anode.team/main/beezee/account/${accountAddress}/"
     }
   ],
   "images": [
